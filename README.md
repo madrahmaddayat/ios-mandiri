@@ -45,12 +45,3 @@ ios-mandiri/
 └── Resources/    Aset aplikasi
 ```
 
-Setiap modul mengikuti VIPER:
-
-| Bagian | Tugas |
-|---|---|
-| View | Menampilkan data dan meneruskan aksi pengguna ke Presenter |
-| Interactor | Mengambil data dari API dan mengubahnya menjadi Entity |
-| Presenter | Mengatur alur dan kondisi tampilan |
-| Entity | Model data dan state halaman |
-| Router | Membuat modul dan mengatur navigasi |
