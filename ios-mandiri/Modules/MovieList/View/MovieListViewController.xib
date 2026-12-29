@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MovieListViewController" customModule="ios_mandiri" customModuleProvider="target">
+            <connections>
+                <outlet property="activityIndicator" destination="kOE-tW-wFE" id="vqg-Hs-yws"/>
+                <outlet property="buttonRetry" destination="8Qn-PO-qaX" id="EkM-Rs-KgU"/>
+                <outlet property="collectionView" destination="zHA-Js-Kaz" id="2dm-he-27o"/>
+                <outlet property="messageLabel" destination="mGs-so-fTM" id="Iie-f7-g0A"/>
+                <outlet property="messageStackView" destination="Ob6-6m-uo9" id="qlC-yd-glD"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="zHA-Js-Kaz">
+                    <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="16" minimumInteritemSpacing="8" id="YF8-cN-A98">
+                        <size key="itemSize" width="110" height="130"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="12" minY="16" maxX="12" maxY="16"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+                <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="kOE-tW-wFE">
+                    <rect key="frame" x="178" y="432.66666666666669" width="37" height="37"/>
+                </activityIndicatorView>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="Ob6-6m-uo9">
+                    <rect key="frame" x="24" y="423.66666666666669" width="345" height="54.666666666666686"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mGs-so-fTM">
+                            <rect key="frame" x="0.0" y="0.0" width="345" height="20.333333333333332"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Qn-PO-qaX">
+                            <rect key="frame" x="0.0" y="20.333333333333318" width="345" height="34.333333333333343"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Retry"/>
+                            <connections>
+                                <action selector="retry:" destination="-1" eventType="touchUpInside" id="TV0-mT-99z"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                </stackView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="Ob6-6m-uo9" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="24" id="ACD-4q-AkR"/>
+                <constraint firstItem="kOE-tW-wFE" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="CJd-fL-rM2"/>
+                <constraint firstItem="Ob6-6m-uo9" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="Du4-S2-e1S"/>
+                <constraint firstItem="zHA-Js-Kaz" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="UY2-Hv-J7W"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="zHA-Js-Kaz" secondAttribute="trailing" id="YSH-dq-Cvu"/>
+                <constraint firstItem="kOE-tW-wFE" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="ZDW-nm-v1h"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Ob6-6m-uo9" secondAttribute="trailing" constant="24" id="aw2-ua-Ofp"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="zHA-Js-Kaz" secondAttribute="bottom" id="gWy-Hk-eLs"/>
+                <constraint firstItem="zHA-Js-Kaz" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="v3J-JG-hk9"/>
+            </constraints>
+            <point key="canvasLocation" x="-47" y="138"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
